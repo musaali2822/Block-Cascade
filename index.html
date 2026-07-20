@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Block Cascade — Privacy Policy</title>
+
+    <style>
+        :root {
+            --bg: #0b1020;
+            --panel: #121a2d;
+            --panel-light: #18233b;
+            --cyan: #37d7ff;
+            --violet: #9b7cff;
+            --green: #4de0a5;
+            --orange: #ffb347;
+            --text: #f3f6ff;
+            --muted: #aab4ce;
+            --border: #263553;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background:
+                linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px),
+                var(--bg);
+            background-size: 32px 32px;
+        }
+
+        .page {
+            width: 92%;
+            max-width: 920px;
+            margin: 40px auto;
+        }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: 46px 30px;
+            text-align: center;
+            background: linear-gradient(140deg, #16213a, #0e1528);
+            border: 1px solid var(--border);
+            border-radius: 22px 22px 0 0;
+        }
+
+        .block-logo {
+            display: grid;
+            grid-template-columns: repeat(4, 34px);
+            grid-template-rows: repeat(4, 34px);
+            gap: 5px;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+
+        .block {
+            border-radius: 6px;
+            background: transparent;
+        }
+
+        .cyan {
+            background: var(--cyan);
+        }
+
+        .violet {
+            background: var(--violet);
+        }
+
+        .green {
+            background: var(--green);
+        }
+
+        .orange {
+            background: var(--orange);
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: 44px;
+            letter-spacing: 0.5px;
+        }
+
+        .hero p {
+            margin: 8px 0 0;
+            color: var(--muted);
+        }
+
+        main {
+            padding: 40px;
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-top: none;
+            border-radius: 0 0 22px 22px;
+            box-shadow: 0 20px 48px rgba(0, 0, 0, 0.28);
+        }
+
+        .privacy-banner {
+            padding: 20px;
+            margin-bottom: 36px;
+            background: linear-gradient(135deg, rgba(55,215,255,0.13), rgba(155,124,255,0.13));
+            border: 1px solid #355279;
+            border-radius: 14px;
+        }
+
+        .privacy-banner strong {
+            color: var(--cyan);
+        }
+
+        section {
+            margin-top: 34px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        h2 {
+            margin: 0 0 10px;
+            font-size: 23px;
+            color: var(--cyan);
+        }
+
+        h2::before {
+            content: "■";
+            margin-right: 10px;
+            color: var(--violet);
+        }
+
+        p {
+            margin: 8px 0;
+            color: var(--muted);
+        }
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin-top: 18px;
+        }
+
+        .game-card {
+            padding: 17px;
+            background: var(--panel-light);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+        }
+
+        .game-card strong {
+            color: var(--green);
+        }
+
+        .contact-box {
+            margin-top: 15px;
+            padding: 18px;
+            background: var(--panel-light);
+            border-left: 5px solid var(--orange);
+            border-radius: 9px;
+        }
+
+        a {
+            color: var(--orange);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer {
+            padding: 24px;
+            text-align: center;
+            color: #7f8ba8;
+            font-size: 14px;
+        }
+
+        @media (max-width: 650px) {
+            .page {
+                margin: 18px auto;
+            }
+
+            .hero {
+                padding: 36px 22px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            main {
+                padding: 25px;
+            }
+
+            .game-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <header class="hero">
+
+        <div class="block-logo">
+            <div class="block"></div>
+            <div class="block cyan"></div>
+            <div class="block cyan"></div>
+            <div class="block"></div>
+
+            <div class="block violet"></div>
+            <div class="block violet"></div>
+            <div class="block cyan"></div>
+            <div class="block"></div>
+
+            <div class="block"></div>
+            <div class="block violet"></div>
+            <div class="block green"></div>
+            <div class="block green"></div>
+
+            <div class="block orange"></div>
+            <div class="block orange"></div>
+            <div class="block orange"></div>
+            <div class="block green"></div>
+        </div>
+
+        <h1>Block Cascade</h1>
+        <p>Privacy Policy</p>
+
+    </header>
+
+    <main>
+
+        <div class="privacy-banner">
+            <strong>Gameplay without tracking.</strong><br>
+            Block Cascade does not collect, transmit, sell, or share personal information.
+        </div>
+
+        <section>
+            <h2>About Block Cascade</h2>
+
+            <p>
+                Block Cascade is a falling-block puzzle game where players arrange
+                pieces, complete horizontal lines, and prevent the stack from reaching
+                the top of the board.
+            </p>
+
+            <p>
+                The game can be played without creating an account or providing
+                personal details.
+            </p>
+        </section>
+
+        <section>
+            <h2>Personal Information</h2>
+
+            <p>
+                Block Cascade does not request or collect names, email addresses,
+                phone numbers, payment details, account information, or precise
+                location data.
+            </p>
+
+            <p>
+                The application does not create personal profiles or identify players.
+            </p>
+        </section>
+
+        <section>
+            <h2>Gameplay Data</h2>
+
+            <p>
+                Falling pieces, cleared lines, scores, levels, and game-board
+                information are used only to operate the game.
+            </p>
+
+            <div class="game-grid">
+                <div class="game-card">
+                    <strong>Scores</strong><br>
+                    May be stored locally.
+                </div>
+
+                <div class="game-card">
+                    <strong>Settings</strong><br>
+                    Remain on the device.
+                </div>
+
+                <div class="game-card">
+                    <strong>Board activity</strong><br>
+                    Is not uploaded.
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Local Storage</h2>
+
+            <p>
+                Block Cascade may save high scores, preferences, or basic progress
+                in the application's local storage.
+            </p>
+
+            <p>
+                This information remains on the user's device and is not sent
+                to the developer or stored on an external server.
+            </p>
+        </section>
+
+        <section>
+            <h2>Device Permissions</h2>
+
+            <p>
+                Block Cascade does not request access to sensitive device functions,
+                including contacts, camera, microphone, location, photos, messages,
+                or personal files.
+            </p>
+        </section>
+
+        <section>
+            <h2>Advertising and Analytics</h2>
+
+            <p>
+                Block Cascade does not use advertising networks, behavioral tracking,
+                or analytics services that collect personal information.
+            </p>
+        </section>
+
+        <section>
+            <h2>Children's Privacy</h2>
+
+            <p>
+                Block Cascade does not knowingly collect personal information
+                from children or from any other users.
+            </p>
+        </section>
+
+        <section>
+            <h2>Policy Updates</h2>
+
+            <p>
+                This Privacy Policy may be revised if the game's features
+                or information practices change.
+            </p>
+
+            <p>
+                Any updated version will be published on this page.
+            </p>
+
+            <p>
+                <strong>Last updated:</strong> July 21, 2026
+            </p>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+
+            <p>
+                For questions about this Privacy Policy, please contact:
+            </p>
+
+            <div class="contact-box">
+                <strong>Email:</strong>
+                <a href="mailto:musaali2822@gmail.com">
+                    musaali2822@gmail.com
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Block Cascade. All rights reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
